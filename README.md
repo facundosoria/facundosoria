@@ -1,0 +1,59 @@
+<p align="center">
+  <img src="assets/portada.svg" alt="Facundo Soria · Backend e infraestructura · Córdoba, Argentina. Al lado, un diagrama de servicios conectados: gateway, api, kafka, postgres, prometheus y grafana." width="100%">
+</p>
+
+## Sobre mí
+
+Soy Facundo, programador backend de Córdoba. Estoy terminando la Tecnicatura Universitaria en Programación en la UTN FRC.
+
+Programo sobre todo en Java con Spring Boot. También me ocupo de lo que viene después de escribir el código, que es armar los contenedores, desplegar y dejar métricas y trazas para poder ver qué pasa cuando algo falla.
+
+En Codemon, el proyecto que muestro acá abajo, hice esa parte.
+
+Además lideré técnicamente al equipo que construyó el servicio de IA de AulaQuest, una plataforma educativa de la facultad.
+
+## Proyectos
+
+### [Codemon TCG](https://github.com/facundosoria/codemon-tcg)
+
+<p>
+  <a href="https://github.com/facundosoria/codemon-tcg"><img src="assets/codemon-jugabilidad.gif" alt="Partida de Codemon TCG contra el bot: el jugador baja una carta, asigna energía y ataca; el rival queda KO y contraataca" width="640"></a>
+</p>
+
+Es un juego de cartas coleccionables online. Lo hicimos en equipo para Programación III, en la UTN FRC, durante 2026.
+
+Las partidas son en tiempo real. Cada jugada entra por REST, el servidor la valida con el motor de reglas y el cambio les llega a los dos jugadores por WebSocket. Se puede jugar contra un bot, en una sala privada con código o en la clasificatoria, que empareja por ELO.
+
+Yo trabajé sobre todo en backend e infraestructura. Armé la observabilidad con Prometheus, Grafana, Tempo y cAdvisor. También hice las sesiones y la autenticación (IP de confianza y verificación por correo), los pagos con Mercado Pago en modo de prueba y el despliegue en el servidor del equipo.
+
+El backend tiene 2610 tests y 96,5 % de cobertura de líneas.
+
+`Java 21` `Spring Boot 3.3` `Spring Security` `OAuth2` `JWT` `WebSocket + STOMP` `PostgreSQL 16` `Flyway` `Redis 7` `MinIO` `Mercado Pago` `Angular 21` `TypeScript` `Tailwind CSS` `Nginx` `Docker Compose` `Prometheus` `Grafana` `Tempo` `OpenTelemetry` `cAdvisor` `JUnit 5` `Mockito` `JaCoCo` `Karma` `Jasmine` `Playwright`
+
+[Ver el repositorio](https://github.com/facundosoria/codemon-tcg)
+
+### AulaQuest · servicio de IA
+
+Es el servicio de IA de AulaQuest, una plataforma educativa de la facultad. Lideré técnicamente al equipo que lo construyó.
+
+Todavía estoy preparando el repositorio para publicarlo.
+
+## Con qué trabajo
+
+| Área | Herramientas |
+|---|---|
+| **Backend** | ![Java](https://img.shields.io/badge/Java-3b4252?style=flat&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3b4252?style=flat&logo=springboot&logoColor=white) ![Spring Security](https://img.shields.io/badge/Spring%20Security-3b4252?style=flat&logo=springsecurity&logoColor=white)<br>También: OAuth2, JWT, WebSocket con STOMP, Eureka, Resilience4j, LangChain4j, OpenAPI, AsyncAPI |
+| **Datos y mensajería** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-3b4252?style=flat&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-3b4252?style=flat&logo=redis&logoColor=white) ![Kafka](https://img.shields.io/badge/Kafka-3b4252?style=flat&logo=apachekafka&logoColor=white) ![Flyway](https://img.shields.io/badge/Flyway-3b4252?style=flat&logo=flyway&logoColor=white)<br>También: pgvector, MinIO |
+| **Tests y calidad** | ![JUnit 5](https://img.shields.io/badge/JUnit%205-3b4252?style=flat&logo=junit5&logoColor=white) ![Mockito](https://img.shields.io/badge/Mockito-3b4252?style=flat) ![Testcontainers](https://img.shields.io/badge/Testcontainers-3b4252?style=flat) ![Playwright](https://img.shields.io/badge/Playwright-3b4252?style=flat)<br>También: JaCoCo, Checkstyle, PMD, WireMock, Karma, Jasmine |
+| **Infraestructura** | ![Docker](https://img.shields.io/badge/Docker-3b4252?style=flat&logo=docker&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-3b4252?style=flat&logo=linux&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-3b4252?style=flat&logo=nginx&logoColor=white) ![Vault](https://img.shields.io/badge/Vault-3b4252?style=flat&logo=vault&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-3b4252?style=flat&logo=githubactions&logoColor=white) |
+| **Observabilidad** | ![Prometheus](https://img.shields.io/badge/Prometheus-3b4252?style=flat&logo=prometheus&logoColor=white) ![Grafana](https://img.shields.io/badge/Grafana-3b4252?style=flat&logo=grafana&logoColor=white) ![Tempo](https://img.shields.io/badge/Tempo-3b4252?style=flat) ![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-3b4252?style=flat&logo=opentelemetry&logoColor=white)<br>También: Micrometer, cAdvisor |
+| **Front** | ![Angular](https://img.shields.io/badge/Angular-3b4252?style=flat&logo=angular&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3b4252?style=flat&logo=typescript&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-3b4252?style=flat&logo=tailwindcss&logoColor=white) |
+| **Mobile** | ![Kotlin](https://img.shields.io/badge/Kotlin-3b4252?style=flat&logo=kotlin&logoColor=white) ![Android](https://img.shields.io/badge/Android-3b4252?style=flat&logo=android&logoColor=white) |
+
+## Qué busco
+
+Busco trabajo de backend, DevOps o infraestructura. Puede ser presencial, híbrido o remoto.
+
+## Contacto
+
+[LinkedIn](https://www.linkedin.com/in/fsoria-molina)

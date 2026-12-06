@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="t d">
+<title id="t">Facundo Soria · Backend e infraestructura · Córdoba, Argentina</title>
+<desc id="d">Diagrama simple de servicios conectados: gateway, api, kafka, postgres, prometheus y grafana.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker></defs>
+<rect x="1" y="1" width="1278" height="318" rx="16" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+
+<!-- Texto -->
+<rect x="56" y="92" width="44" height="5" rx="2.5" fill="#2563eb"/>
+<text x="54" y="166" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="64" font-weight="700" fill="#1f2937" letter-spacing="-1">Facundo Soria</text>
+<text x="56" y="208" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'Courier New', monospace" font-size="18" fill="#6b7280">Backend e infraestructura · Córdoba, Argentina</text>
+
+<!-- Cajas -->
+<g font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'Courier New', monospace" font-size="17" fill="#1f2937">
+<rect x="588" y="134" width="168" height="52" rx="14" fill="#fff" stroke="#d1d5db" stroke-width="1.5"/>
+<g transform="translate(602,148)" fill="none" stroke="#1f2937" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M6.5 6.5h.01M9.5 6.5h.01"/></g>
+<text x="636" y="166">gateway</text>
+
+<rect x="836" y="134" width="168" height="52" rx="14" fill="#f8fbff" stroke="#2563eb" stroke-width="1.8"/>
+<g transform="translate(850,148)" fill="none" stroke="#1f2937" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="7" rx="1.5"/><rect x="4" y="14" width="16" height="7" rx="1.5"/><path d="M8 6.5h.01M8 17.5h.01M12 10v4"/></g>
+<text x="884" y="166" font-weight="700">api</text>
+
+<rect x="1076" y="40" width="168" height="52" rx="14" fill="#fff" stroke="#d1d5db" stroke-width="1.5"/>
+<g transform="translate(1090,54)" fill="none" stroke="#1f2937" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h6l-1 8 9-12h-6z"/></g>
+<text x="1124" y="72">kafka</text>
+
+<rect x="1076" y="134" width="168" height="52" rx="14" fill="#fff" stroke="#d1d5db" stroke-width="1.5"/>
+<g transform="translate(1090,148)" fill="none" stroke="#1f2937" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></g>
+<text x="1124" y="166">postgres</text>
+
+<rect x="836" y="228" width="168" height="52" rx="14" fill="#fff" stroke="#d1d5db" stroke-width="1.5"/>
+<g transform="translate(850,242)" fill="none" stroke="#1f2937" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4v16h16M8 16v-4M12 16V8M16 16v-6"/></g>
+<text x="884" y="260">prometheus</text>
+
+<rect x="1076" y="228" width="168" height="52" rx="14" fill="#fff" stroke="#d1d5db" stroke-width="1.5"/>
+<g transform="translate(1090,242)" fill="none" stroke="#1f2937" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 18a9 9 0 1 1 16 0M12 14l4-5"/><circle cx="12" cy="14" r="1.5"/></g>
+<text x="1124" y="260">grafana</text>
+</g>
+
+<!-- Flechas -->
+<g fill="none" stroke="#2563eb" stroke-width="1.8" stroke-linejoin="round">
+<path d="M758,160 L834,160" marker-end="url(#a)"/>
+<path d="M1006,160 L1074,160" marker-end="url(#a)"/>
+<path d="M960,132 L960,66 L1074,66" marker-end="url(#a)"/>
+<path d="M920,226 L920,188" marker-end="url(#a)"/>
+<path d="M1074,254 L1006,254" marker-end="url(#a)"/>
+</g>
+<g font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, 'Courier New', monospace" font-size="14" fill="#2563eb" text-anchor="middle">
+<text x="796" y="150">REST</text>
+<text x="1040" y="150">SQL</text>
+<text x="1017" y="56">eventos</text>
+<text x="932" y="212" text-anchor="start">scrape</text>
+<text x="1040" y="244">PromQL</text>
+</g>
+</svg>
