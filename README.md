@@ -55,6 +55,12 @@ Me encargo de la infraestructura y del servidor: todo corre en Docker Compose y 
 
 ### AulaQuest · servicio de IA
 
+<p>
+  <img src="assets/aulaquest-generador.png" alt="Generador de evaluaciones de AulaQuest: el docente elige el material del curso y la cantidad, el tipo y la dificultad de las preguntas" width="640">
+  <br>
+  <sub>Generador de evaluaciones, en un entorno local con datos de demo.</sub>
+</p>
+
 Es el servicio de IA de AulaQuest, una plataforma educativa de la facultad. Lideré técnicamente al equipo que lo construyó. Diseñé e implementé el generador de evaluaciones; el evaluador, el tutor y la moderación los construimos en equipo. También estuve a cargo de la infraestructura y los despliegues de todo el proyecto.
 
 Todavía estoy preparando el repositorio para publicarlo.
