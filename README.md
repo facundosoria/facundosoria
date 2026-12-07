@@ -26,7 +26,7 @@ Las partidas son en tiempo real. Cada jugada entra por REST, el servidor la vali
 
 Yo trabajé sobre todo en backend e infraestructura. Armé la observabilidad con Prometheus, Grafana, Tempo y cAdvisor. También hice las sesiones y la autenticación (IP de confianza y verificación por correo), los pagos con Mercado Pago en modo de prueba y el despliegue en el servidor del equipo.
 
-También escribí las pruebas del backend (unitarias, de integración y de extremo a extremo) y las integré a la validación de cada cambio, para que el equipo pudiera tocar el código con confianza.
+También apoyé al equipo con las pruebas de punta a punta y la documentación, y me ocupé de las correcciones posteriores a la entrega.
 
 `Java 21` `Spring Boot 3.3` `Spring Security` `OAuth2` `JWT` `WebSocket + STOMP` `PostgreSQL 16` `Flyway` `Redis 7` `MinIO` `Mercado Pago` `Angular 21` `TypeScript` `Tailwind CSS` `Nginx` `Docker Compose` `Prometheus` `Grafana` `Tempo` `OpenTelemetry` `cAdvisor` `JUnit 5` `Mockito` `JaCoCo` `Karma` `Jasmine` `Playwright`
 
