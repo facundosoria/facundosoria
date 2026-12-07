@@ -40,7 +40,9 @@ También apoyé al equipo con las pruebas de punta a punta y la documentación, 
 ### [MU Dynasty](https://github.com/facundosoria/mu-dynasty)
 
 <p>
-  <a href="https://github.com/facundosoria/mu-dynasty"><img src="assets/mu-mapa-en-vivo.png" alt="Mapa en vivo de MuControl: el mapa de Noria con el jugador, los mobs y los NPCs, y el detalle del personaje seleccionado" width="640"></a>
+  <a href="https://github.com/facundosoria/mu-dynasty"><img src="assets/mu-personajes.jpg" alt="Selección de personaje de MU Dynasty en el servidor local: cinco personajes de nivel 400 de una cuenta de prueba" width="640"></a>
+  <br>
+  <sub>Captura del cliente original de MU Online, © Webzen. Sin afiliación.</sub>
 </p>
 
 Es un proyecto personal. Me gustan los videojuegos y elegí MU Online porque me recordaba a mi infancia: quería levantar mi propio servidor y administrarlo. Es un juego con muchos problemas de seguridad, y eso me llevó a investigar hasta llegar a OpenMU y MuMain, dos proyectos de código abierto.
@@ -58,6 +60,10 @@ Es el servicio de IA de AulaQuest, una plataforma educativa de la facultad. Lide
 Todavía estoy preparando el repositorio para publicarlo.
 
 ### [Bedu Shop](https://github.com/facundosoria/bedu-shop)
+
+<p>
+  <a href="https://github.com/facundosoria/bedu-shop"><img src="assets/bedu-shop.png" alt="Tres pantallas de Bedu Shop: catálogo, detalle de producto y carrito" width="640"></a>
+</p>
 
 App de tienda online para Android en Kotlin, el proyecto final del bootcamp de Bedu en 2021, hecho en equipo. Mi parte fue el login, el registro y las animaciones.
 
