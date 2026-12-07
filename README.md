@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Facundo Soria · Backend · DevOps · Infraestructura · Córdoba, Argentina" width="100%">
+  <img src="assets/banner.svg" alt="Facundo Soria · Software Developer · Córdoba, Argentina" width="100%">
 </p>
 
 <p align="center">

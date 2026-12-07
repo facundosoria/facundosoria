@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="280" viewBox="0 0 1280 280" role="img" aria-labelledby="t">
-<title id="t">Facundo Soria · Backend · DevOps · Infraestructura · Córdoba, Argentina</title>
+<title id="t">Facundo Soria · Software Developer · Córdoba, Argentina</title>
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
     <stop offset="0" stop-color="#131a26"/>
@@ -14,7 +14,7 @@
 
 <rect x="600" y="154" width="80" height="2" fill="#5fb3b3"/>
 
-<text x="640" y="196" text-anchor="middle" font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#cbd5e1" letter-spacing="4">BACKEND · DEVOPS · INFRAESTRUCTURA</text>
+<text x="640" y="196" text-anchor="middle" font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#cbd5e1" letter-spacing="6">SOFTWARE DEVELOPER</text>
 
 <text x="640" y="230" text-anchor="middle" font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="15" fill="#8391a5" letter-spacing="0.5">Córdoba, Argentina</text>
 </svg>
