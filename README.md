@@ -13,7 +13,7 @@ Soy Facundo, programador backend de Córdoba. Estoy terminando la Tecnicatura Un
 
 Programo sobre todo en Java con Spring Boot. También me ocupo de lo que viene después de escribir el código, que es armar los contenedores, desplegar y dejar métricas y trazas para poder ver qué pasa cuando algo falla.
 
-En los proyectos de acá abajo hice esa parte: en Codemon con el equipo de la facultad y en MU Dynasty, un proyecto mío.
+Esa parte la hice en Codemon, con el equipo de la facultad, y en MU Dynasty, un proyecto mío.
 
 Además lideré técnicamente al equipo que construyó el servicio de IA de AulaQuest, una plataforma educativa de la facultad.
 
@@ -49,13 +49,13 @@ Es un proyecto personal. Me gustan los videojuegos y elegí MU Online porque me 
 
 Me encargo de la infraestructura y del servidor: todo corre en Docker Compose y se opera desde MuControl, una consola con dry-run, auditoría y un mapa en vivo. También tiene un launcher con manifiestos firmados y el balance de clases medido con tests.
 
-`.NET 10` `C#` `PostgreSQL` `Entity Framework Core` `Docker Compose` `nginx` `WPF` `Ed25519` `Angular` `OpenTelemetry` `Grafana` `PowerShell`
+`.NET 10` `C#` `PostgreSQL` `Entity Framework Core` `Docker Compose` `nginx` `WPF` `Ed25519` `PowerShell` `Angular`
 
 [Ver el repositorio](https://github.com/facundosoria/mu-dynasty)
 
 ### AulaQuest · servicio de IA
 
-Es el servicio de IA de AulaQuest, una plataforma educativa de la facultad. Lideré técnicamente al equipo que lo construyó.
+Es el servicio de IA de AulaQuest, una plataforma educativa de la facultad. Lideré técnicamente al equipo que lo construyó. Diseñé e implementé el generador de evaluaciones; el evaluador, el tutor y la moderación los construimos en equipo. También estuve a cargo de la infraestructura y los despliegues de todo el proyecto.
 
 Todavía estoy preparando el repositorio para publicarlo.
 
