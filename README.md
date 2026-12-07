@@ -1,5 +1,10 @@
 <p align="center">
-  <img src="assets/portada.svg" alt="Facundo Soria · Backend e infraestructura · Córdoba, Argentina. Al lado, un diagrama de servicios conectados: gateway, api, kafka, postgres, prometheus y grafana." width="100%">
+  <img src="assets/banner.svg" alt="Facundo Soria · Backend · DevOps · Infraestructura · Córdoba, Argentina" width="100%">
+</p>
+
+<p align="center">
+  <a href="mailto:facundo.cba2@gmail.com">facundo.cba2@gmail.com</a> ·
+  <a href="https://www.linkedin.com/in/fsoria-molina">LinkedIn</a>
 </p>
 
 ## Sobre mí
@@ -78,4 +83,4 @@ Busco trabajo de backend, DevOps o infraestructura. Puede ser presencial, híbri
 
 ## Contacto
 
-[LinkedIn](https://www.linkedin.com/in/fsoria-molina)
+[facundo.cba2@gmail.com](mailto:facundo.cba2@gmail.com) · [LinkedIn](https://www.linkedin.com/in/fsoria-molina)
