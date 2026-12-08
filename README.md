@@ -53,17 +53,21 @@ Me encargo de la infraestructura y del servidor: todo corre en Docker Compose y 
 
 [Ver el repositorio](https://github.com/facundosoria/mu-dynasty)
 
-### AulaQuest · servicio de IA
+### [AulaQuest · servicio de IA](https://github.com/facundosoria/aulaquest)
 
 <p>
-  <img src="assets/aulaquest-generador.png" alt="Generador de evaluaciones de AulaQuest: el docente elige el material del curso y la cantidad, el tipo y la dificultad de las preguntas" width="640">
+  <a href="https://github.com/facundosoria/aulaquest"><img src="assets/aulaquest-modelos.gif" alt="AI Gateway de AulaQuest: el admin elige el modelo del tutor, lo prueba contra el proveedor y suma un modelo de respaldo" width="640"></a>
   <br>
-  <sub>Generador de evaluaciones, en un entorno local con datos de demo.</sub>
+  <sub>Modelos por función con respaldo, en un entorno local. La prueba contra el proveedor es real; los demás datos son de demo.</sub>
 </p>
 
-Es el servicio de IA de AulaQuest, una plataforma educativa de la facultad. Lideré técnicamente al equipo que lo construyó. Diseñé e implementé el generador de evaluaciones; el evaluador, el tutor y la moderación los construimos en equipo. También estuve a cargo de la infraestructura y los despliegues de todo el proyecto.
+Es el servicio de IA de AulaQuest, una plataforma educativa de la facultad hecha por varios equipos. Todas las funciones de IA de la plataforma pasan por este servicio, que decide qué modelo usar, con qué clave, cuánto cuesta y qué hacer si el proveedor no responde.
 
-Todavía estoy preparando el repositorio para publicarlo.
+Lideré técnicamente al equipo que lo construyó. Diseñé e implementé el generador de evaluaciones; el evaluador, el tutor con RAG, el cuaderno del alumno, el agente del curso y la moderación los construimos en equipo. También estuve a cargo de la infraestructura y los despliegues de todo el proyecto.
+
+`Java 21` `Spring Boot` `Arquitectura hexagonal` `Kafka` `PostgreSQL` `pgvector` `Vault` `LangChain4j` `OpenAPI` `AsyncAPI` `Docker Compose` `Prometheus` `Angular`
+
+[Ver el repositorio](https://github.com/facundosoria/aulaquest)
 
 ### [Bedu Shop](https://github.com/facundosoria/bedu-shop)
 
