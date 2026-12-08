@@ -15,7 +15,7 @@ Programo sobre todo en Java con Spring Boot. También me ocupo de lo que viene d
 
 Esa parte la hice en Codemon, con el equipo de la facultad, y en MU Dynasty, un proyecto mío.
 
-Además lideré técnicamente al equipo que construyó el servicio de IA de AulaQuest, una plataforma educativa de la facultad.
+Además lideré técnicamente al equipo que construyó el servicio de IA de AulaQuest, una plataforma educativa de la facultad, y armé Skill Hub, el catálogo de convenciones que usaban sus equipos y sus agentes de IA.
 
 ## Proyectos
 
@@ -69,6 +69,22 @@ Lideré técnicamente al equipo que lo construyó. Diseñé e implementé el gen
 
 [Ver el repositorio](https://github.com/facundosoria/aulaquest)
 
+### [Skill Hub](https://github.com/facundosoria/skillhub)
+
+<p>
+  <a href="https://github.com/facundosoria/skillhub"><img src="assets/skillhub-mcp.gif" alt="Un agente de Claude Code busca en Skill Hub la convención de errores de Java, la lee y propone una revisión por MCP, que aparece en la pantalla de revisión" width="640"></a>
+  <br>
+  <sub>Un agente consulta el catálogo por MCP y propone una mejora. Instancia local con datos de demo; la terminal es una reproducción de una sesión real.</sub>
+</p>
+
+Es un catálogo de convenciones de ingeniería para equipos que programan con agentes de IA, y lo usaron los equipos de AulaQuest. Tiene dos caras sobre los mismos datos: una web para buscar, escribir y revisar las convenciones, y un servidor MCP al que se conecta el agente del IDE para consultarlas antes de escribir código y proponer cambios.
+
+Lo empecé yo en Next.js y lo migré a Spring Boot y Angular. Escribí el servidor MCP, la búsqueda full-text, las sesiones y las API keys, la API, el front y las salas donde los agentes de distintos equipos acuerdan contratos. Después tres compañeros sumaron OAuth con Ory Hydra, el mapa de dependencias y el monitoreo de infraestructura.
+
+`Java 21` `Spring Boot 3.4` `MCP (JSON-RPC)` `PostgreSQL 16` `Full-text search` `Flyway` `Ory Hydra` `OAuth 2.1` `SSE` `Angular 22` `Tailwind CSS` `Caddy` `Docker Compose` `Testcontainers` `Vitest`
+
+[Ver el repositorio](https://github.com/facundosoria/skillhub)
+
 ### [Bedu Shop](https://github.com/facundosoria/bedu-shop)
 
 <p>
@@ -85,7 +101,7 @@ App de tienda online para Android en Kotlin, el proyecto final del bootcamp de B
 
 | Área | Herramientas |
 |---|---|
-| **Backend** | ![Java](https://img.shields.io/badge/Java-3b4252?style=flat&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3b4252?style=flat&logo=springboot&logoColor=white) ![Spring Security](https://img.shields.io/badge/Spring%20Security-3b4252?style=flat&logo=springsecurity&logoColor=white)<br>También: .NET y C#, OAuth2, JWT, WebSocket con STOMP, Eureka, Resilience4j, LangChain4j, OpenAPI, AsyncAPI |
+| **Backend** | ![Java](https://img.shields.io/badge/Java-3b4252?style=flat&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3b4252?style=flat&logo=springboot&logoColor=white) ![Spring Security](https://img.shields.io/badge/Spring%20Security-3b4252?style=flat&logo=springsecurity&logoColor=white)<br>También: .NET y C#, OAuth2, JWT, WebSocket con STOMP, Eureka, Resilience4j, LangChain4j, OpenAPI, AsyncAPI, MCP, Ory Hydra |
 | **Datos y mensajería** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-3b4252?style=flat&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-3b4252?style=flat&logo=redis&logoColor=white) ![Kafka](https://img.shields.io/badge/Kafka-3b4252?style=flat&logo=apachekafka&logoColor=white) ![Flyway](https://img.shields.io/badge/Flyway-3b4252?style=flat&logo=flyway&logoColor=white)<br>También: pgvector, MinIO |
 | **Tests y calidad** | ![JUnit 5](https://img.shields.io/badge/JUnit%205-3b4252?style=flat&logo=junit5&logoColor=white) ![Mockito](https://img.shields.io/badge/Mockito-3b4252?style=flat) ![Testcontainers](https://img.shields.io/badge/Testcontainers-3b4252?style=flat) ![Playwright](https://img.shields.io/badge/Playwright-3b4252?style=flat)<br>También: JaCoCo, Checkstyle, PMD, WireMock, Karma, Jasmine |
 | **Infraestructura** | ![Docker](https://img.shields.io/badge/Docker-3b4252?style=flat&logo=docker&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-3b4252?style=flat&logo=linux&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-3b4252?style=flat&logo=nginx&logoColor=white) ![Vault](https://img.shields.io/badge/Vault-3b4252?style=flat&logo=vault&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-3b4252?style=flat&logo=githubactions&logoColor=white) |
