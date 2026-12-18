@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Facundo Soria · Software Developer · Córdoba, Argentina" width="100%">
+  <img src="assets/banner.svg" alt="Facundo Soria · Backend Developer · Java, Spring Boot, IA aplicada · Córdoba, Argentina" width="100%">
 </p>
 
 <p align="center">
@@ -11,13 +11,45 @@
 
 Soy Facundo, programador backend de Córdoba. Estoy terminando la Tecnicatura Universitaria en Programación en la UTN FRC.
 
-Programo sobre todo en Java con Spring Boot. También me ocupo de lo que viene después de escribir el código, que es armar los contenedores, desplegar y dejar métricas y trazas para poder ver qué pasa cuando algo falla.
+Programo sobre todo en Java con Spring Boot. En 2026 lideré técnicamente al equipo que construyó el servicio de IA de AulaQuest, una plataforma educativa de la facultad: la única puerta de la plataforma a los modelos de lenguaje, con un modelo por función, claves de los proveedores en Vault y control del costo de cada llamada. También armé Skill Hub, el catálogo de convenciones que usaban sus equipos y sus agentes de IA.
 
-Esa parte la hice en Codemon, con el equipo de la facultad, y en MU Dynasty, un proyecto mío.
-
-Además lideré técnicamente al equipo que construyó el servicio de IA de AulaQuest, una plataforma educativa de la facultad, y armé Skill Hub, el catálogo de convenciones que usaban sus equipos y sus agentes de IA.
+Además me ocupo de lo que viene después de escribir el código, que es armar los contenedores, desplegar y dejar métricas y trazas para poder ver qué pasa cuando algo falla. Esa parte la hice en AulaQuest, en Codemon, con el equipo de la facultad, y en MU Dynasty, un proyecto mío.
 
 ## Proyectos
+
+### [AulaQuest · servicio de IA](https://github.com/facundosoria/aulaquest)
+
+<p>
+  <a href="https://github.com/facundosoria/aulaquest"><img src="assets/aulaquest-modelos.gif" alt="AI Gateway de AulaQuest: el admin elige el modelo del tutor, lo prueba contra el proveedor y suma un modelo de respaldo" width="640"></a>
+  <br>
+  <sub>Modelos por función con respaldo, en un entorno local. La prueba contra el proveedor es real; los demás datos son de demo.</sub>
+</p>
+
+Es el servicio de IA de AulaQuest, una plataforma educativa de la facultad hecha por varios equipos. Todas las funciones de IA de la plataforma pasan por este servicio, que decide qué modelo usar, con qué clave, cuánto cuesta y qué hacer si el proveedor no responde.
+
+Cada función (tutor, evaluadores, generadores, agente, moderación, búsqueda en el material) tiene su propio modelo, que la organización define y un curso puede reemplazar, con modelos de respaldo. Las claves de los proveedores se cargan desde la web y se guardan en Vault: la base solo tiene la referencia y se rotan sin cortar el servicio.
+
+Lideré técnicamente al equipo que lo construyó. Diseñé e implementé el generador de evaluaciones; el evaluador, el tutor con RAG, el cuaderno del alumno, el agente del curso y la moderación los construimos en equipo. También estuve a cargo de la infraestructura y los despliegues de todo el proyecto.
+
+`Java 21` `Spring Boot` `Arquitectura hexagonal` `Kafka` `PostgreSQL` `pgvector` `Vault` `LangChain4j` `OpenAPI` `AsyncAPI` `Docker Compose` `Prometheus` `Angular`
+
+[Ver el repositorio](https://github.com/facundosoria/aulaquest)
+
+### [Skill Hub](https://github.com/facundosoria/skillhub)
+
+<p>
+  <a href="https://github.com/facundosoria/skillhub"><img src="assets/skillhub-mcp.gif" alt="Un agente de Claude Code busca en Skill Hub la convención de errores de Java, la lee y propone una revisión por MCP, que aparece en la pantalla de revisión" width="640"></a>
+  <br>
+  <sub>Un agente consulta el catálogo por MCP y propone una mejora. Instancia local con datos de demo; la terminal es una reproducción de una sesión real.</sub>
+</p>
+
+Es un catálogo de convenciones de ingeniería para equipos que programan con agentes de IA, y lo usaron los equipos de AulaQuest. Tiene dos caras sobre los mismos datos: una web para buscar, escribir y revisar las convenciones, y un servidor MCP al que se conecta el agente del IDE para consultarlas antes de escribir código y proponer cambios.
+
+Lo empecé yo en Next.js y lo migré a Spring Boot y Angular. Escribí el servidor MCP, la búsqueda full-text, las sesiones y las API keys, la API, el front y las salas donde los agentes de distintos equipos acuerdan contratos. Después tres compañeros sumaron OAuth con Ory Hydra, el mapa de dependencias y el monitoreo de infraestructura.
+
+`Java 21` `Spring Boot 3.4` `MCP (JSON-RPC)` `PostgreSQL 16` `Full-text search` `Flyway` `Ory Hydra` `OAuth 2.1` `SSE` `Angular 22` `Tailwind CSS` `Caddy` `Docker Compose` `Testcontainers` `Vitest`
+
+[Ver el repositorio](https://github.com/facundosoria/skillhub)
 
 ### [Codemon TCG](https://github.com/facundosoria/codemon-tcg)
 
@@ -53,38 +85,6 @@ Me encargo de la infraestructura y del servidor: todo corre en Docker Compose y 
 
 [Ver el repositorio](https://github.com/facundosoria/mu-dynasty)
 
-### [AulaQuest · servicio de IA](https://github.com/facundosoria/aulaquest)
-
-<p>
-  <a href="https://github.com/facundosoria/aulaquest"><img src="assets/aulaquest-modelos.gif" alt="AI Gateway de AulaQuest: el admin elige el modelo del tutor, lo prueba contra el proveedor y suma un modelo de respaldo" width="640"></a>
-  <br>
-  <sub>Modelos por función con respaldo, en un entorno local. La prueba contra el proveedor es real; los demás datos son de demo.</sub>
-</p>
-
-Es el servicio de IA de AulaQuest, una plataforma educativa de la facultad hecha por varios equipos. Todas las funciones de IA de la plataforma pasan por este servicio, que decide qué modelo usar, con qué clave, cuánto cuesta y qué hacer si el proveedor no responde.
-
-Lideré técnicamente al equipo que lo construyó. Diseñé e implementé el generador de evaluaciones; el evaluador, el tutor con RAG, el cuaderno del alumno, el agente del curso y la moderación los construimos en equipo. También estuve a cargo de la infraestructura y los despliegues de todo el proyecto.
-
-`Java 21` `Spring Boot` `Arquitectura hexagonal` `Kafka` `PostgreSQL` `pgvector` `Vault` `LangChain4j` `OpenAPI` `AsyncAPI` `Docker Compose` `Prometheus` `Angular`
-
-[Ver el repositorio](https://github.com/facundosoria/aulaquest)
-
-### [Skill Hub](https://github.com/facundosoria/skillhub)
-
-<p>
-  <a href="https://github.com/facundosoria/skillhub"><img src="assets/skillhub-mcp.gif" alt="Un agente de Claude Code busca en Skill Hub la convención de errores de Java, la lee y propone una revisión por MCP, que aparece en la pantalla de revisión" width="640"></a>
-  <br>
-  <sub>Un agente consulta el catálogo por MCP y propone una mejora. Instancia local con datos de demo; la terminal es una reproducción de una sesión real.</sub>
-</p>
-
-Es un catálogo de convenciones de ingeniería para equipos que programan con agentes de IA, y lo usaron los equipos de AulaQuest. Tiene dos caras sobre los mismos datos: una web para buscar, escribir y revisar las convenciones, y un servidor MCP al que se conecta el agente del IDE para consultarlas antes de escribir código y proponer cambios.
-
-Lo empecé yo en Next.js y lo migré a Spring Boot y Angular. Escribí el servidor MCP, la búsqueda full-text, las sesiones y las API keys, la API, el front y las salas donde los agentes de distintos equipos acuerdan contratos. Después tres compañeros sumaron OAuth con Ory Hydra, el mapa de dependencias y el monitoreo de infraestructura.
-
-`Java 21` `Spring Boot 3.4` `MCP (JSON-RPC)` `PostgreSQL 16` `Full-text search` `Flyway` `Ory Hydra` `OAuth 2.1` `SSE` `Angular 22` `Tailwind CSS` `Caddy` `Docker Compose` `Testcontainers` `Vitest`
-
-[Ver el repositorio](https://github.com/facundosoria/skillhub)
-
 ### [Bedu Shop](https://github.com/facundosoria/bedu-shop)
 
 <p>
@@ -111,7 +111,7 @@ App de tienda online para Android en Kotlin, el proyecto final del bootcamp de B
 
 ## Qué busco
 
-Busco trabajo de backend, DevOps o infraestructura. Puede ser presencial, híbrido o remoto.
+Busco trabajo de backend (Java y Spring Boot, APIs REST, integración de modelos de lenguaje), DevOps o infraestructura. Puede ser presencial, híbrido o remoto.
 
 ## Contacto
 
