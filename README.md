@@ -38,9 +38,9 @@ Lideré técnicamente al equipo que lo construyó. Diseñé e implementé el gen
 ### [Skill Hub](https://github.com/facundosoria/skillhub)
 
 <p>
-  <a href="https://github.com/facundosoria/skillhub"><img src="assets/skillhub-mcp.gif" alt="Un agente de Claude Code busca en Skill Hub la convención de errores de Java, la lee y propone una revisión por MCP, que aparece en la pantalla de revisión" width="640"></a>
+  <a href="https://github.com/facundosoria/skillhub"><img src="assets/skillhub-catalogo.gif" alt="El catálogo de Skill Hub con las convenciones cargadas: se busca ProblemDetail y se abre la convención de Java con la regla, el motivo y el código de ejemplo" width="640"></a>
   <br>
-  <sub>Un agente consulta el catálogo por MCP y propone una mejora. Instancia local con datos de demo; la terminal es una reproducción de una sesión real.</sub>
+  <sub>El catálogo con las convenciones cargadas: búsqueda y detalle de una regla. Instancia local con datos de demo.</sub>
 </p>
 
 Es un catálogo de convenciones de ingeniería para equipos que programan con agentes de IA, y lo usaron los equipos de AulaQuest. Tiene dos caras sobre los mismos datos: una web para buscar, escribir y revisar las convenciones, y un servidor MCP al que se conecta el agente del IDE para consultarlas antes de escribir código y proponer cambios.
@@ -72,9 +72,9 @@ También apoyé al equipo con las pruebas de punta a punta y la documentación, 
 ### [MU Dynasty](https://github.com/facundosoria/mu-dynasty)
 
 <p>
-  <a href="https://github.com/facundosoria/mu-dynasty"><img src="assets/mu-personajes.jpg" alt="Selección de personaje de MU Dynasty en el servidor local: cinco personajes de nivel 400 de una cuenta de prueba" width="640"></a>
+  <a href="https://github.com/facundosoria/mu-dynasty"><img src="assets/mu-juego.gif" alt="Un personaje de nivel 400 pelea en el servidor local de MU Dynasty" width="640"></a>
   <br>
-  <sub>Captura del cliente original de MU Online, © Webzen. Sin afiliación.</sub>
+  <sub>En el juego, sobre mi servidor local. Captura del cliente original de MU Online, © Webzen. Sin afiliación.</sub>
 </p>
 
 Es un proyecto personal. Me gustan los videojuegos y elegí MU Online porque me recordaba a mi infancia: quería levantar mi propio servidor y administrarlo. Es un juego con muchos problemas de seguridad, y eso me llevó a investigar hasta llegar a OpenMU y MuMain, dos proyectos de código abierto.
