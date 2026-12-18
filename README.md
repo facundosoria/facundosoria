@@ -61,7 +61,7 @@ Es un juego de cartas coleccionables online. Lo hicimos en equipo para Programac
 
 Las partidas son en tiempo real. Cada jugada entra por REST, el servidor la valida con el motor de reglas y el cambio les llega a los dos jugadores por WebSocket. Se puede jugar contra un bot, en una sala privada con código o en la clasificatoria, que empareja por ELO.
 
-Yo trabajé sobre todo en backend e infraestructura. Armé la observabilidad con Prometheus, Grafana, Tempo y cAdvisor. También hice las sesiones y la autenticación (IP de confianza y verificación por correo), los pagos con Mercado Pago en modo de prueba y el despliegue en el servidor del equipo.
+Yo trabajé sobre todo en backend e infraestructura. Armé la observabilidad con Prometheus, Grafana, Tempo y cAdvisor. También hice las sesiones y la autenticación (JWT, login con Google, verificación por correo, doble factor ante una IP nueva y recuperación de contraseña), los pagos con Mercado Pago en modo de prueba y el despliegue en el servidor del equipo.
 
 También apoyé al equipo con las pruebas de punta a punta y la documentación, y me ocupé de las correcciones posteriores a la entrega.
 
