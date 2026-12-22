@@ -29,7 +29,7 @@ Es el servicio de IA de AulaQuest, una plataforma educativa de la facultad hecha
 
 Cada función (tutor, evaluadores, generadores, agente, moderación, búsqueda en el material) tiene su propio modelo, que la organización define y un curso puede reemplazar, con modelos de respaldo. Las claves de los proveedores se cargan desde la web y se guardan en Vault: la base solo tiene la referencia y se rotan sin cortar el servicio.
 
-Lideré técnicamente al equipo que lo construyó. Diseñé e implementé el generador de evaluaciones; el evaluador, el tutor con RAG, el cuaderno del alumno, el agente del curso y la moderación los construimos en equipo. También estuve a cargo de la infraestructura y los despliegues de todo el proyecto.
+Lideré técnicamente al equipo que lo construyó. Diseñé e implementé el generador de evaluaciones; el evaluador, el tutor con RAG, el cuaderno del alumno, el agente del curso y la moderación los construimos en equipo. También estuve a cargo de la infraestructura y los despliegues de todo el proyecto. Nos organizamos con Scrum y Taiga.
 
 `Java 21` `Spring Boot` `Arquitectura hexagonal` `Kafka` `PostgreSQL` `pgvector` `Vault` `LangChain4j` `OpenAPI` `AsyncAPI` `Docker Compose` `Prometheus` `Angular`
 
